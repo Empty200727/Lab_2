@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!main.py
+!particle_lab/
+!particle_lab/*.py
+particle_lab/__pycache__/
